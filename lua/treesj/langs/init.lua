@@ -28,6 +28,7 @@ M.configured_langs = {
   'cpp',
   'c',
   'c_sharp',
+  'fsharp',
   'toml',
   'yaml',
   'nix',
